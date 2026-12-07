@@ -416,108 +416,6 @@
 <div class="projects-container">
 
   <!-- PROJECT 1 -->
-  <div class="project-block" id="thermal-analysis">
-    <div class="project-header">
-      <div class="project-header-left">
-        <h2>Thermal Isolation & Safety Design Study</h2>
-        <p>Exhaust Mounting Solution — Steady-State Thermal FEA</p>
-      </div>
-      <div class="project-tools">
-        <span class="tag tag-accent">ANSYS Discovery</span>
-        <span class="tag">SolidWorks</span>
-        <span class="tag">Thermal FEA</span>
-        <span class="tag">Material Science</span>
-      </div>
-    </div>
-    <div class="project-body">
-      <h3>Objective</h3>
-      <p>Design and validate a safe, high-efficiency mounting solution for a 190°C diesel heater exhaust pipe passing through a structural panel in a 0°C ambient environment. The goal was to minimize heat conduction to the surrounding structure while maintaining non-combustible safety requirements.</p>
-
-      <h3>Methodology</h3>
-      <p>The analysis followed a rigorous digital engineering workflow using CAD modeling in SolidWorks followed by Steady-State Thermal FEA in ANSYS Discovery. Four materials with widely varying thermal conductivity were compared across identical boundary conditions.</p>
-      <ul>
-        <li>CAD plate geometry modeled in SolidWorks with a central exhaust hole</li>
-        <li>190°C Fixed Temperature applied to inner face of exhaust hole (heat source)</li>
-        <li>Convection (h = 10 W/m·K) applied to all exterior surfaces at 0°C ambient</li>
-        <li>Total Heat Flux (Qout) measured as the key performance metric across all four material simulations</li>
-      </ul>
-
-      <h3>Simulation Results</h3>
-      <div class="img-grid">
-        <figure>
-          <img src="images/projects/thermal-analysis/carbon steel window.png" alt="Carbon Steel Thermal Analysis">
-          <figcaption>Carbon Steel — 39.3W Heat Flow</figcaption>
-        </figure>
-        <figure>
-          <img src="images/projects/thermal-analysis/stainless steel window.png" alt="Stainless Steel Thermal Analysis">
-          <figcaption>Stainless Steel — 20.6W Heat Flow</figcaption>
-        </figure>
-        <figure>
-          <img src="images/projects/thermal-analysis/aluminum window.png" alt="Aluminum Thermal Analysis">
-          <figcaption>Aluminum 6061 — 53.5W Heat Flow</figcaption>
-        </figure>
-        <figure>
-          <img src="images/projects/thermal-analysis/plywood window.png" alt="Plywood Thermal Analysis">
-          <figcaption>Plywood — 0.856W Heat Flow</figcaption>
-        </figure>
-      </div>
-
-      <h3>Quantitative Results</h3>
-      <div class="results-table-wrap" role="region" aria-label="Scrollable results table" tabindex="0">
-      <table class="results-table">
-        <thead>
-          <tr>
-            <th>Material</th>
-            <th>Thermal Conductivity (k)</th>
-            <th>Total Heat Flow (Qout)</th>
-            <th>Performance</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Carbon Steel 1020</td>
-            <td>54.1 W/(m·K)</td>
-            <td>39.3 W</td>
-            <td>Baseline — poor isolation</td>
-          </tr>
-          <tr>
-            <td>Stainless Steel 316</td>
-            <td>14.6 W/(m·K)</td>
-            <td>20.6 W</td>
-            <td>47.6% reduction vs. carbon steel</td>
-          </tr>
-          <tr>
-            <td>Aluminum 6061-T6</td>
-            <td>155 W/(m·K)</td>
-            <td>53.5 W</td>
-            <td>Highest conduction — worst isolation</td>
-          </tr>
-          <tr class="highlight-row">
-            <td>Plywood</td>
-            <td>0.13 W/(m·K)</td>
-            <td>0.856 W</td>
-            <td>97.8% reduction — optimal isolation</td>
-          </tr>
-        </tbody>
-      </table>
-      </div>
-
-      <h3>Engineering Recommendation</h3>
-      <p>Plywood delivered optimal thermal performance (Qout = 0.856 W) — a 97.8% reduction versus carbon steel baseline. Rather than eliminating plywood due to the 190°C fire hazard, the final design decision adds a non-combustible ceramic collar between the exhaust pipe and wood surface. This approach solves the safety constraint through design iteration rather than performance compromise.</p>
-
-      <h3>Skills Demonstrated</h3>
-      <div class="skills-chips">
-        <span class="tag">CAD Modeling</span>
-        <span class="tag">Steady-State Thermal FEA</span>
-        <span class="tag">Boundary Condition Definition</span>
-        <span class="tag">Material Selection</span>
-        <span class="tag">Safety Analysis</span>
-        <span class="tag">Design Iteration</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- PROJECT 2 -->
   <div class="project-block" id="clutch-fork-fea">
     <div class="project-header">
       <div class="project-header-left">
@@ -629,6 +527,108 @@
         <span class="tag">Value Engineering</span>
         <span class="tag">Mesh Refinement</span>
         <span class="tag">Factor of Safety Evaluation</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECT 2 -->
+  <div class="project-block" id="thermal-analysis">
+    <div class="project-header">
+      <div class="project-header-left">
+        <h2>Thermal Isolation & Safety Design Study</h2>
+        <p>Exhaust Mounting Solution — Steady-State Thermal FEA</p>
+      </div>
+      <div class="project-tools">
+        <span class="tag tag-accent">ANSYS Discovery</span>
+        <span class="tag">SolidWorks</span>
+        <span class="tag">Thermal FEA</span>
+        <span class="tag">Material Science</span>
+      </div>
+    </div>
+    <div class="project-body">
+      <h3>Objective</h3>
+      <p>Design and validate a safe, high-efficiency mounting solution for a 190°C diesel heater exhaust pipe passing through a structural panel in a 0°C ambient environment. The goal was to minimize heat conduction to the surrounding structure while maintaining non-combustible safety requirements.</p>
+
+      <h3>Methodology</h3>
+      <p>The analysis followed a rigorous digital engineering workflow using CAD modeling in SolidWorks followed by Steady-State Thermal FEA in ANSYS Discovery. Four materials with widely varying thermal conductivity were compared across identical boundary conditions.</p>
+      <ul>
+        <li>CAD plate geometry modeled in SolidWorks with a central exhaust hole</li>
+        <li>190°C Fixed Temperature applied to inner face of exhaust hole (heat source)</li>
+        <li>Convection (h = 10 W/m·K) applied to all exterior surfaces at 0°C ambient</li>
+        <li>Total Heat Flux (Qout) measured as the key performance metric across all four material simulations</li>
+      </ul>
+
+      <h3>Simulation Results</h3>
+      <div class="img-grid">
+        <figure>
+          <img src="images/projects/thermal-analysis/carbon steel window.png" alt="Carbon Steel Thermal Analysis">
+          <figcaption>Carbon Steel — 39.3W Heat Flow</figcaption>
+        </figure>
+        <figure>
+          <img src="images/projects/thermal-analysis/stainless steel window.png" alt="Stainless Steel Thermal Analysis">
+          <figcaption>Stainless Steel — 20.6W Heat Flow</figcaption>
+        </figure>
+        <figure>
+          <img src="images/projects/thermal-analysis/aluminum window.png" alt="Aluminum Thermal Analysis">
+          <figcaption>Aluminum 6061 — 53.5W Heat Flow</figcaption>
+        </figure>
+        <figure>
+          <img src="images/projects/thermal-analysis/plywood window.png" alt="Plywood Thermal Analysis">
+          <figcaption>Plywood — 0.856W Heat Flow</figcaption>
+        </figure>
+      </div>
+
+      <h3>Quantitative Results</h3>
+      <div class="results-table-wrap" role="region" aria-label="Scrollable results table" tabindex="0">
+      <table class="results-table">
+        <thead>
+          <tr>
+            <th>Material</th>
+            <th>Thermal Conductivity (k)</th>
+            <th>Total Heat Flow (Qout)</th>
+            <th>Performance</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Carbon Steel 1020</td>
+            <td>54.1 W/(m·K)</td>
+            <td>39.3 W</td>
+            <td>Baseline — poor isolation</td>
+          </tr>
+          <tr>
+            <td>Stainless Steel 316</td>
+            <td>14.6 W/(m·K)</td>
+            <td>20.6 W</td>
+            <td>47.6% reduction vs. carbon steel</td>
+          </tr>
+          <tr>
+            <td>Aluminum 6061-T6</td>
+            <td>155 W/(m·K)</td>
+            <td>53.5 W</td>
+            <td>Highest conduction — worst isolation</td>
+          </tr>
+          <tr class="highlight-row">
+            <td>Plywood</td>
+            <td>0.13 W/(m·K)</td>
+            <td>0.856 W</td>
+            <td>97.8% reduction — optimal isolation</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h3>Engineering Recommendation</h3>
+      <p>Plywood delivered optimal thermal performance (Qout = 0.856 W) — a 97.8% reduction versus carbon steel baseline. Rather than eliminating plywood due to the 190°C fire hazard, the final design decision adds a non-combustible ceramic collar between the exhaust pipe and wood surface. This approach solves the safety constraint through design iteration rather than performance compromise.</p>
+
+      <h3>Skills Demonstrated</h3>
+      <div class="skills-chips">
+        <span class="tag">CAD Modeling</span>
+        <span class="tag">Steady-State Thermal FEA</span>
+        <span class="tag">Boundary Condition Definition</span>
+        <span class="tag">Material Selection</span>
+        <span class="tag">Safety Analysis</span>
+        <span class="tag">Design Iteration</span>
       </div>
     </div>
   </div>
