@@ -207,3 +207,16 @@ html{scroll-behavior:smooth}body{background:var(--bg)!important;color:var(--text
     margin-top: 0 !important;
   }
 }
+
+
+/* Consistent blue styling for all homepage hero links. */
+.hero-actions .btn {
+  background: #6cb5ff !important;
+  border-color: #6cb5ff !important;
+  color: #07111f !important;
+}
+.hero-actions .btn:hover {
+  background: #8bc8ff !important;
+  border-color: #8bc8ff !important;
+  color: #07111f !important;
+}
