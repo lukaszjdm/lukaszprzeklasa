@@ -313,7 +313,32 @@
       font-weight: 500;
     }
 
+
     .highlight-row td { background: rgba(232,160,32,0.06); }
+
+    .material-selection {
+      margin: 1.2rem 0 1.4rem;
+      padding: 1rem 1.2rem;
+      border: 1px solid rgba(232,160,32,0.55);
+      border-left: 4px solid var(--accent);
+      background: rgba(232,160,32,0.08);
+    }
+
+    .material-selection-label {
+      display: block;
+      margin-bottom: 0.25rem;
+      color: var(--accent);
+      font-family: var(--mono-font);
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .material-selection p {
+      margin: 0;
+      color: var(--text);
+    }
 
     /* SKILLS CHIPS */
     .skills-chips {
@@ -493,6 +518,10 @@
 
       <h3>Methodology</h3>
       <p>Static Structural FEA was conducted in SolidWorks Simulation under a 2500 N worst-case panic-load, accounting for the 4:1 mechanical advantage of the clutch pedal arm and the high clamp pressure of a Stage 2 hydraulic system.</p>
+      <div class="material-selection">
+        <span class="material-selection-label">Selected Material · Carbon Steel</span>
+        <p>Chosen for its strength, stiffness, and durability compared with 3D-printable materials such as PLA and ABS. Its availability, my existing welding experience, and access to surplus steel also made it a practical, cost-effective option for fabrication.</p>
+      </div>
       <ul>
         <li>Custom eyelet modeled in SolidWorks to match E36 pedal pin and Tilton-style master cylinder rod dimensions</li>
         <li>2500 N (~560 lbs) axial force applied at clutch pedal leverage ratio</li>
