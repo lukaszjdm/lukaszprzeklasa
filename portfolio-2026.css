@@ -220,3 +220,32 @@ html{scroll-behavior:smooth}body{background:var(--bg)!important;color:var(--text
   border-color: #8bc8ff !important;
   color: #07111f !important;
 }
+
+
+/* Shared page-header alignment and typography for Engineering, Automotive, and Software. */
+.page-header {
+  padding: 100px 0 32px !important;
+}
+.page-header-inner {
+  max-width: 1100px !important;
+  padding: 0 2.5rem !important;
+  margin: 0 auto !important;
+}
+.page-header h1 {
+  font-family: 'Bebas Neue', sans-serif !important;
+  font-size: clamp(3rem, 8vw, 7rem) !important;
+  letter-spacing: 0.02em !important;
+  line-height: 0.95 !important;
+  margin: 0 0 1.5rem !important;
+}
+.page-header p {
+  color: #a3b2c5 !important;
+  max-width: 560px !important;
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 0.97rem !important;
+  line-height: 1.7 !important;
+  margin: 0 !important;
+}
+@media (max-width: 768px) {
+  .page-header-inner { padding: 0 1.2rem !important; }
+}
