@@ -57,3 +57,132 @@ html{scroll-behavior:smooth}body{background:var(--bg)!important;color:var(--text
   .profile-overview{margin-top:0!important}
   .profile-overview-inner{box-shadow:0 14px 38px rgba(0,0,0,.2)}
 }
+
+
+/* Homepage overview: keep the hero actions clear and use the page width efficiently. */
+@media (min-width: 851px) {
+  .hero {
+    min-height: 670px !important;
+    padding-bottom: 80px !important;
+  }
+
+  .profile-overview {
+    margin: 0 auto !important;
+  }
+}
+
+.profile-overview {
+  position: relative;
+  z-index: 1;
+  margin-top: 0 !important;
+}
+
+.profile-overview-inner {
+  display: block;
+  padding: clamp(24px, 3vw, 38px);
+}
+
+.profile-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+}
+
+.profile-overview .section-title {
+  margin-bottom: 14px;
+}
+
+.profile-overview .about-text {
+  max-width: 980px;
+}
+
+.profile-overview .about-text p {
+  margin-bottom: 9px;
+}
+
+.profile-overview .stats-grid {
+  width: 205px;
+  min-width: 205px;
+  margin: 0;
+}
+
+.profile-overview .stat-box {
+  padding: 18px 16px;
+}
+
+.profile-skills {
+  margin-top: 30px;
+}
+
+.profile-skills-heading {
+  margin-bottom: 14px;
+}
+
+.profile-overview .skills-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.profile-overview .skill-card {
+  min-width: 0;
+  padding: 16px 18px;
+}
+
+.profile-overview .skill-list li {
+  font-size: .76rem;
+  line-height: 1.4;
+  padding: 4px 0;
+}
+
+#featured-projects {
+  padding-top: clamp(48px, 5vw, 70px) !important;
+}
+
+@media (max-width: 1000px) {
+  .profile-overview .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 850px) {
+  .profile-overview {
+    margin: 0 auto !important;
+  }
+
+  .profile-main {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .profile-overview .stats-grid {
+    width: min(100%, 260px);
+    min-width: 0;
+  }
+
+  .profile-skills {
+    margin-top: 26px;
+  }
+
+  .profile-overview .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .profile-overview-inner {
+    padding: 22px 18px;
+  }
+
+  .profile-overview .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-overview .skill-list {
+    display: block;
+  }
+
+  #featured-projects {
+    padding-top: 44px !important;
+  }
+}
