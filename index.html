@@ -407,20 +407,9 @@
   <link rel="stylesheet" href="portfolio-2026.css?v=20261104-overlap3">
 
 <style>
-  .stat-detail{margin-top:7px;color:#a3b2c5;font-size:.72rem;line-height:1.5}
-  .profile-overview .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .hands-on-section{max-width:1500px!important;padding:clamp(55px,6vw,90px) clamp(24px,4vw,70px)!important}
-  .hands-on-section .section-title{margin-bottom:14px}
-  .hands-on-intro{max-width:820px;color:#b9c9da;margin-bottom:28px}
-  .hands-on-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-  .hands-on-card{background:#111c2b;border:1px solid #29394b;border-radius:14px;padding:22px}
-  .hands-on-card h3{font-family:'DM Mono',monospace;font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:#78baff;margin-bottom:14px}
-  .hands-on-card ul{list-style:none}
-  .hands-on-card li{color:#b9c9da;font-size:.86rem;line-height:1.6;padding:9px 0;border-bottom:1px solid #29394b}
-  .hands-on-card li:last-child{border-bottom:0}
-  .hands-on-card strong{color:#edf5ff;font-weight:600}
-  @media(max-width:1000px){.hands-on-grid{grid-template-columns:1fr 1fr}}
-  @media(max-width:650px){.hands-on-section{padding:52px 16px!important}.hands-on-grid{grid-template-columns:1fr}.hands-on-card{padding:19px}.profile-overview .stats-grid{grid-template-columns:1fr 1fr}}
+  .profile-overview .stats-grid{grid-template-columns:minmax(0,1fr)}
+  .capabilities-grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  @media(max-width:650px){.profile-overview .stats-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 
 </head>
@@ -460,103 +449,58 @@
       <p class="section-label">About Me / Capabilities</p>
       <h2 class="section-title" id="about-heading">Engineer by Degree.<br>Technician by Nature.</h2>
       <div class="about-text">
-        <p>I've spent more than eight years repairing, troubleshooting, fabricating, and restoring mechanical systems. My experience spans automotive systems, small engines, residential equipment, appliance repair, metal fabrication, and bodywork.</p>
-        <p>I earned my B.S. in Mechanical Engineering from UIC in 2024. I combine practical hands-on problem-solving with engineering fundamentals, CAD modeling, structural analysis, and simulation, and I'm looking to apply that background in an entry-level mechanical engineering role.</p>
+        <p>I've spent more than eight years working hands-on with mechanical systems, from diagnosing and repairing engines, transmissions, hydraulics, and electrical systems to fabricating components and restoring vehicles and equipment.</p>
+        <p>I earned my B.S. in Mechanical Engineering from UIC in 2024. I bring practical experience across mechanical repair, fabrication, and troubleshooting together with engineering fundamentals in CAD, simulation, and mechanical analysis. I'm looking to apply that combination in an entry-level mechanical engineering role.</p>
       </div>
       <div class="stats-grid">
-      <div class="stat-box">
-        <div class="stat-value">8+</div>
-        <div class="stat-label">Years of Hands-On Experience</div>
+        <div class="stat-box">
+          <div class="stat-value">8+</div>
+          <div class="stat-label">Years of Hands-On Experience</div>
+        </div>
       </div>
-      <div class="stat-box">
-        <div class="stat-value">$50K+</div>
-        <div class="stat-label">eBay Sales Revenue</div>
-        <div class="stat-detail">250+ items sold · 100% positive feedback</div>
-      </div>
-    </div>
     </div>
     <div class="profile-skills">
       <p class="section-label">What I Bring</p>
-      <h2 class="profile-skills-heading">Skills &amp; Tools</h2>
-      <div class="skills-grid">
-      <div class="skill-card">
-        <h3>Engineering Software</h3>
-        <ul class="skill-list">
-          <li>SolidWorks CAD</li>
-          <li>ANSYS Mechanical (Structural FEA)</li>
-          <li>MATLAB</li>
-          <li>Microsoft Excel</li>
-        </ul>
-      </div>
-      <div class="skill-card">
-        <h3>Mechanical Analysis</h3>
-        <ul class="skill-list">
-          <li>Finite Element Analysis</li>
-          <li>Structural &amp; Thermal Analysis</li>
-          <li>Mechanical Design</li>
-          <li>Root Cause Analysis</li>
-        </ul>
-      </div>
-      <div class="skill-card">
-        <h3>Fabrication</h3>
-        <ul class="skill-list">
-          <li>Flux-Core Arc Welding (FCAW)</li>
-          <li>Sheet-Metal Fabrication</li>
-          <li>Mechanical Assembly</li>
-          <li>3D Printing &amp; Prototyping</li>
-          <li>Precision Measurement</li>
-          <li>Electrical Wiring &amp; Soldering</li>
-        </ul>
-      </div>
-      <div class="skill-card">
-        <h3>Diagnostics</h3>
-        <ul class="skill-list">
-          <li>Engine &amp; Drivetrain Troubleshooting</li>
-          <li>OBD-II &amp; BMW INPA Diagnostics</li>
-          <li>Electrical Fault Isolation</li>
-          <li>Brake, Steering &amp; Suspension Systems</li>
-        </ul>
+      <h2 class="profile-skills-heading">Skills &amp; Capabilities</h2>
+      <div class="skills-grid capabilities-grid">
+        <div class="skill-card">
+          <h3>Engineering &amp; Analysis</h3>
+          <ul class="skill-list">
+            <li>SolidWorks CAD Modeling</li>
+            <li>ANSYS Mechanical · Structural FEA</li>
+            <li>Finite Element Analysis</li>
+            <li>Structural &amp; Thermal Analysis</li>
+            <li>Mechanical Design &amp; Problem Solving</li>
+            <li>MATLAB &amp; Microsoft Excel</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Mechanical Systems &amp; Diagnostics</h3>
+          <ul class="skill-list">
+            <li>Engine, Transmission &amp; Drivetrain Systems</li>
+            <li>Cooling, Fuel, Exhaust &amp; A/C Systems</li>
+            <li>Hydraulic, Brake &amp; Clutch Systems</li>
+            <li>Steering, Suspension, Bushings &amp; Wheel Assemblies</li>
+            <li>Electrical Troubleshooting &amp; Wiring</li>
+            <li>OBD-II &amp; BMW INPA Diagnostics</li>
+            <li>Small Engines, Appliances &amp; Residential Equipment</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Fabrication &amp; Restoration</h3>
+          <ul class="skill-list">
+            <li>FCAW Welding &amp; Sheet-Metal Fabrication</li>
+            <li>Structural, Frame &amp; Rust Repair</li>
+            <li>Drilling, Cutting, Grinding &amp; Component Modification</li>
+            <li>Mechanical Assembly &amp; Repair</li>
+            <li>3D Printing &amp; Prototyping</li>
+            <li>Precision Measurement</li>
+            <li>Bodywork, Painting &amp; Surface Refinishing</li>
+            <li>Electrical Wiring &amp; Soldering</li>
+          </ul>
+        </div>
       </div>
     </div>
-  </div>
-</section>
-
-
-<section id="hands-on-experience" class="hands-on-section" aria-labelledby="hands-on-heading">
-  <p class="section-label">Beyond the Engineering Projects</p>
-  <h2 class="section-title" id="hands-on-heading">Hands-On Mechanical Experience</h2>
-  <p class="hands-on-intro">A broad range of practical experience diagnosing, repairing, modifying, fabricating, and restoring mechanical systems across vehicles, equipment, and residential applications.</p>
-  <div class="hands-on-grid">
-    <article class="hands-on-card">
-      <h3>Mechanical Systems &amp; Repair</h3>
-      <ul>
-        <li><strong>Engine &amp; Powertrain:</strong> Engine repair and replacement, timing systems, fuel delivery, sensors, and related components.</li>
-        <li><strong>Transmission &amp; Drivetrain:</strong> Transmission and clutch work, driveshafts, differentials, axles, and CV joints.</li>
-        <li><strong>Cooling &amp; Climate Control:</strong> Cooling system repairs, radiators, pumps, thermostats, A/C components, and climate controls.</li>
-        <li><strong>Hydraulic &amp; Brake Systems:</strong> Brake and clutch hydraulics, calipers, master cylinders, hard lines, and power steering.</li>
-        <li><strong>Steering, Suspension &amp; Wheels:</strong> Control arms, bushings, ball joints, tie rods, shocks, struts, wheel bearings, and hubs.</li>
-        <li><strong>Electrical, Fuel &amp; Exhaust:</strong> Wiring, electrical diagnosis, fuel systems, exhaust components, OBD-II, and BMW INPA diagnostics.</li>
-      </ul>
-    </article>
-    <article class="hands-on-card">
-      <h3>Fabrication &amp; Restoration</h3>
-      <ul>
-        <li><strong>Structural &amp; Rust Repair:</strong> Corrosion removal, cutting and replacing damaged metal, patch panels, and frame repairs.</li>
-        <li><strong>Welding &amp; Metal Fabrication:</strong> FCAW welding, sheet-metal work, custom brackets, and component modification.</li>
-        <li><strong>Machining &amp; Shop Processes:</strong> Drilling, grinding, cutting, material preparation, and hands-on fabrication.</li>
-        <li><strong>Bodywork &amp; Refinishing:</strong> Surface preparation, body repairs, sanding, painting, clear coat, wet sanding, polishing, and buffing.</li>
-        <li><strong>Interior &amp; Exterior Repairs:</strong> Glass, windows, regulators, mirrors, lighting, bumpers, seats, trim, and related components.</li>
-      </ul>
-    </article>
-    <article class="hands-on-card">
-      <h3>Equipment &amp; Residential Systems</h3>
-      <ul>
-        <li><strong>Small Engines &amp; Equipment:</strong> Repair and troubleshooting of small engines and mechanical equipment.</li>
-        <li><strong>Motorcycles &amp; ATVs:</strong> Mechanical repair and component-level troubleshooting.</li>
-        <li><strong>Appliance Repair:</strong> Washing machine diagnosis and repair.</li>
-        <li><strong>Residential Systems:</strong> Water heater and gas heating equipment repair and troubleshooting.</li>
-      </ul>
-    </article>
   </div>
 </section>
 
