@@ -252,11 +252,23 @@
     .img-grid img:hover { transform: scale(1.04); }
 
     /* Preserve the full hydroplane build and testing photos in the gallery. */
-    .hydroplane-gallery img {
-      height: 260px;
-      object-fit: contain;
-      background: #0a101a;
-    }
+    .hydroplane-gallery {
+       grid-template-columns: repeat(2, minmax(0, 1fr));
+       gap: 16px;
+       background: transparent;
+       border: 0;
+     }
+     .hydroplane-gallery img {
+       height: 360px;
+       object-fit: contain;
+       background: #0a101a;
+       cursor: zoom-in;
+     }
+     .hydroplane-gallery figcaption { display: none; }
+     @media (max-width: 700px) {
+       .hydroplane-gallery { grid-template-columns: 1fr; }
+       .hydroplane-gallery img { height: 300px; }
+     }
 
     .img-grid figcaption {
       padding: 0.7rem 1rem;
@@ -660,7 +672,7 @@
         </figure>
         <figure>
           <img src="images/projects/hydroplane/hydroplane-expo-rear.jpg" alt="Rear view of the hydroplane showing its transom and 15 horsepower outboard motor" loading="lazy">
-          <figcaption>Propulsion installation — rear view showing the transom and 15 HP Mercury Mariner outboard.</figcaption>
+          <figcaption>Completed hydroplane — rear profile at the UIC Engineering EXPO.</figcaption>
         </figure>
         <figure>
           <img src="images/projects/hydroplane/hydroplane-water-testing.jpg" alt="Team member operating the completed hydroplane during on-water testing" loading="lazy">
