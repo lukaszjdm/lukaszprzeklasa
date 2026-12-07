@@ -186,3 +186,24 @@ html{scroll-behavior:smooth}body{background:var(--bg)!important;color:var(--text
     padding-top: 44px !important;
   }
 }
+
+
+/* Capabilities-only homepage section; the hero carries the personal introduction. */
+.profile-overview-inner {
+  display: block;
+  padding: clamp(24px, 3vw, 38px);
+}
+
+.profile-skills {
+  margin-top: 0 !important;
+}
+
+.profile-skills-heading {
+  margin-bottom: 18px;
+}
+
+@media (min-width: 851px) {
+  .profile-overview {
+    margin-top: 0 !important;
+  }
+}
