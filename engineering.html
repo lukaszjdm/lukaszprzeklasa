@@ -261,6 +261,26 @@
     }
 
     /* RESULTS TABLE */
+
+    /* Keep wide engineering results readable on narrow screens. */
+    .results-table-wrap {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: thin;
+    }
+
+    .results-table-wrap .results-table {
+      min-width: 720px;
+    }
+
+    .results-table-wrap:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
     .results-table {
       width: 100%;
       border-collapse: collapse;
@@ -399,6 +419,7 @@
       </div>
 
       <h3>Quantitative Results</h3>
+      <div class="results-table-wrap" role="region" aria-label="Scrollable results table" tabindex="0">
       <table class="results-table">
         <thead>
           <tr>
@@ -435,6 +456,7 @@
           </tr>
         </tbody>
       </table>
+      </div>
 
       <h3>Engineering Recommendation</h3>
       <p>Plywood delivered optimal thermal performance (Qout = 0.856 W) — a 97.8% reduction versus carbon steel baseline. Rather than eliminating plywood due to the 190°C fire hazard, the final design decision adds a non-combustible ceramic collar between the exhaust pipe and wood surface. This approach solves the safety constraint through design iteration rather than performance compromise.</p>
@@ -496,6 +518,7 @@
       </div>
 
       <h3>Quantitative Results</h3>
+      <div class="results-table-wrap" role="region" aria-label="Scrollable results table" tabindex="0">
       <table class="results-table">
         <thead>
           <tr>
@@ -522,8 +545,10 @@
           </tr>
         </tbody>
       </table>
+      </div>
 
       <h3>Value Engineering Analysis</h3>
+      <div class="results-table-wrap" role="region" aria-label="Scrollable results table" tabindex="0">
       <table class="results-table">
         <thead>
           <tr>
@@ -545,6 +570,7 @@
           </tr>
         </tbody>
       </table>
+      </div>
       <p>This represents a <strong style="color:var(--accent)">90% cost reduction</strong> while maintaining a safety margin that exceeds Stage 2 hydraulic clutch system requirements.</p>
 
       <h3>Skills Demonstrated</h3>
