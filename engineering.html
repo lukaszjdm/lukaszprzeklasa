@@ -711,6 +711,52 @@
         <li>Evaluated stress, deformation, and safety factors across varying load cases</li>
       </ul>
 
+      <h3>Representative Material Comparison</h3>
+      <p>To provide context for the material-selection study, the following reference properties illustrate how candidate bolt materials differ in stiffness and approximate yield strength. Values are representative published properties and are not recovered outputs from the original ANSYS models.</p>
+      <div class="results-table-wrap" role="region" aria-label="Representative bolt material properties" tabindex="0">
+        <table class="results-table">
+          <thead>
+            <tr>
+              <th>Candidate Material</th>
+              <th>Young's Modulus</th>
+              <th>Approx. Yield Strength</th>
+              <th>Key Consideration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="highlight-row">
+              <td>AISI 4140 Alloy Steel</td>
+              <td>205 GPa</td>
+              <td>~655 MPa</td>
+              <td>High strength and stiffness; strength depends on heat treatment</td>
+            </tr>
+            <tr>
+              <td>Stainless Steel 304</td>
+              <td>193 GPa</td>
+              <td>~215 MPa</td>
+              <td>Corrosion resistance with moderate strength</td>
+            </tr>
+            <tr>
+              <td>Aluminum 6061-T6</td>
+              <td>69 GPa</td>
+              <td>~276 MPa</td>
+              <td>Low weight, but lower stiffness than steel</td>
+            </tr>
+            <tr>
+              <td>Copper C110</td>
+              <td>117 GPa</td>
+              <td>~70 MPa</td>
+              <td>High electrical and thermal conductivity; relatively low strength</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="material-selection">
+        <span class="material-selection-label">Recommended Candidate · AISI 4140 Alloy Steel</span>
+        <p>For a strength-focused bolted connection, AISI 4140 alloy steel is the strongest candidate of these four when appropriately heat-treated. Its high yield strength and stiffness make it suitable for demanding mechanical fastening applications. Final selection would still depend on the actual loads, bolt size, heat treatment, fatigue requirements, corrosion exposure, and compatibility with the plate material.</p>
+      </div>
+
       <h3>Skills Demonstrated</h3>
       <div class="skills-chips">
         <span class="tag">ANSYS FEA</span>
