@@ -83,10 +83,15 @@
     .nav-links a.active { color: var(--accent); }
 
     .page-header {
-      padding: 10rem 2.5rem 5rem;
-      border-bottom: 1px solid var(--border);
+      padding: 100px 2.5rem 70px;
       position: relative;
       overflow: hidden;
+      background: radial-gradient(ellipse at 85% 20%, #1a3a5b, transparent 50%);
+    }
+
+    .page-header-inner {
+      max-width: 1100px;
+      margin: 0 auto;
     }
 
     .page-tag {
@@ -339,17 +344,19 @@
   <ul class="nav-links">
     <li><a href="index.html">Home</a></li>
     <li><a href="engineering.html">Engineering</a></li>
-    <li><a href="software.html">Software</a></li>
     <li><a href="automotive.html" class="active">Automotive</a></li>
+    <li><a href="software.html">Software</a></li>
     <li><a href="mailto:przeklasaluke@gmail.com">Contact</a></li>
   </ul>
 </nav>
 
-<div class="page-header">
-  <p class="page-tag">Portfolio / Automotive</p>
-  <h1>Automotive<br>Projects</h1>
-  <p>Hands-on vehicle restoration, diagnostics, fabrication, and system-level mechanical work.</p>
-</div>
+<header class="page-header">
+  <div class="page-header-inner">
+    <p class="page-tag">Portfolio / Automotive</p>
+    <h1>Automotive<br>Projects</h1>
+    <p>Hands-on vehicle restoration, diagnostics, fabrication, and system-level mechanical work.</p>
+  </div>
+</header>
 
 <div class="projects-container">
 
