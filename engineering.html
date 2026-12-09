@@ -695,111 +695,128 @@
     <div class="project-header">
       <div class="project-header-left">
         <h2>Bolt Stress Study & FEA Analysis</h2>
-        <p>Multi-Material Bolt Selection Study · ANSYS FEA</p>
+        <p>Bolt Size and Plate Material Comparison · ANSYS Static Structural</p>
       </div>
       <div class="project-tools">
         <span class="tag tag-accent">ANSYS</span>
-        <span class="tag">FEA</span>
-        <span class="tag">Mesh Convergence</span>
+        <span class="tag">SolidWorks</span>
+        <span class="tag">21 Simulations</span>
+        <span class="tag">Team Project</span>
         <span class="tag">Apr – May 2023</span>
       </div>
     </div>
     <div class="project-body">
       <h3>Overview</h3>
-      <p>Assessed bolt sizes and materials using ANSYS to determine optimal bolt selection for various loading applications. The study evaluated stress resistance and failure thresholds across multiple bolt configurations under compressive, shear, and combined loading conditions.</p>
+      <p>Course project (ME 347) completed with a team of four. The task was to find the best bolt for a bolted joint in a machined part by running FEA under different loads. We compared three steel bolt sizes (¼″, ⅜″, ½″) clamping plates made of aluminum alloy and of copper alloy, under compressive, shear, and combined loading, and calculated the stiffness of each joint. The design requirement was a factor of safety of at least 2.</p>
 
       <h3>Methodology</h3>
       <ul>
-        <li>Performed finite element analysis to simulate compressive, shear, and combined loading on bolted plate assemblies</li>
-        <li>Identified critical structural failure modes and stress concentrations for each configuration</li>
-        <li>Conducted mesh refinement and convergence studies to validate model accuracy</li>
-        <li>Evaluated stress, deformation, and safety factors across varying load cases</li>
+        <li>Bolt, nut, washer, and plate parts modeled in SolidWorks and imported into ANSYS Static Structural, with the nut threads mated to the bolt</li>
+        <li>Same boundary condition in every run: fixed support on one face of the bottom plate</li>
+        <li>Steel bolts and fasteners; top and bottom plates assigned aluminum alloy or copper alloy</li>
+        <li>Compression: remote force on the top washer, ramped in 10 steps from 0 to 1,950.3 lbf (¼″), 3,373.5 lbf (⅜″), or 6,536.1 lbf (½″)</li>
+        <li>Shear: pressure on the top plate ramped to 911.23 psi, with the remote force suppressed</li>
+        <li>Combined: compression and shear applied together</li>
+        <li>Mesh: fine span angle center, with node counts of 182,154 (¼″), 94,313 (⅜″), and 244,921 (½″), above the 50,000-node requirement</li>
+        <li>Factor of safety = 90 kpsi bolt yield strength (given) ÷ maximum equivalent (von Mises) stress</li>
+        <li>Joint stiffness from a linear best-fit of force versus deformation (Hooke's law)</li>
       </ul>
 
-      <h3>Representative Material Comparison</h3>
-      <p>To provide context for the material-selection study, the following reference properties illustrate how candidate bolt materials differ in stiffness and approximate yield strength. Values are representative published properties and are not recovered outputs from the original ANSYS models.</p>
-      <div class="results-table-wrap" role="region" aria-label="Representative bolt material properties" tabindex="0">
+      <h3>Simulation Plots</h3>
+      <div class="img-grid">
+        <figure>
+          <img src="images/projects/bolt-study/copper-three-eighths-combined-deformation.png" alt="ANSYS total deformation plot of the ⅜ inch bolt in copper plates under combined loading" loading="lazy">
+          <figcaption>Total deformation — ⅜″ bolt, copper plates, combined loading (max 1.676E-4 in)</figcaption>
+        </figure>
+        <figure>
+          <img src="images/projects/bolt-study/copper-three-eighths-combined-von-mises.png" alt="ANSYS equivalent von Mises stress plot of the ⅜ inch bolt in copper plates under combined loading" loading="lazy">
+          <figcaption>Equivalent (von Mises) stress — ⅜″ bolt, copper plates, combined loading (max 24,382 psi)</figcaption>
+        </figure>
+      </div>
+
+      <h3>Factor of Safety Results</h3>
+      <div class="results-table-wrap" role="region" aria-label="Factor of safety by bolt size, load, and plate material" tabindex="0">
         <table class="results-table">
           <thead>
             <tr>
-              <th>Candidate Material</th>
-              <th>Young's Modulus</th>
-              <th>Approx. Yield Strength</th>
-              <th>Key Consideration</th>
+              <th>Load</th>
+              <th>Bolt</th>
+              <th>Aluminum: Max Stress</th>
+              <th>Aluminum: FoS</th>
+              <th>Copper: Max Stress</th>
+              <th>Copper: FoS</th>
             </tr>
           </thead>
           <tbody>
-            <tr class="highlight-row">
-              <td>AISI 4140 Alloy Steel</td>
-              <td>205 GPa</td>
-              <td>~655 MPa</td>
-              <td>High strength and stiffness; strength depends on heat treatment</td>
-            </tr>
-            <tr>
-              <td>Stainless Steel 304</td>
-              <td>193 GPa</td>
-              <td>~215 MPa</td>
-              <td>Corrosion resistance with moderate strength</td>
-            </tr>
-            <tr>
-              <td>Aluminum 6061-T6</td>
-              <td>69 GPa</td>
-              <td>~276 MPa</td>
-              <td>Low weight, but lower stiffness than steel</td>
-            </tr>
-            <tr>
-              <td>Copper C110</td>
-              <td>117 GPa</td>
-              <td>~70 MPa</td>
-              <td>High electrical and thermal conductivity; relatively low strength</td>
-            </tr>
+            <tr><td>Compression</td><td>¼″</td><td>99.96 kpsi</td><td>0.90</td><td>17.85 kpsi</td><td>5.04</td></tr>
+            <tr><td>Compression</td><td>⅜″</td><td>19.65 kpsi</td><td>4.58</td><td>13.77 kpsi</td><td>6.54</td></tr>
+            <tr><td>Compression</td><td>½″</td><td>15.18 kpsi</td><td>5.93</td><td>12.74 kpsi</td><td>7.07</td></tr>
+            <tr><td>Shear</td><td>¼″</td><td>34.09 kpsi</td><td>2.64</td><td>23.47 kpsi</td><td>3.83</td></tr>
+            <tr><td>Shear</td><td>⅜″</td><td>17.57 kpsi</td><td>5.12</td><td>14.77 kpsi</td><td>6.09</td></tr>
+            <tr><td>Shear</td><td>½″</td><td>8.54 kpsi</td><td>10.54</td><td>5.98 kpsi</td><td>15.06</td></tr>
+            <tr><td>Combined</td><td>¼″</td><td>98.03 kpsi</td><td>0.92</td><td>32.48 kpsi</td><td>2.77</td></tr>
+            <tr class="highlight-row"><td>Combined</td><td>⅜″</td><td>34.95 kpsi</td><td>2.58</td><td>24.38 kpsi</td><td>3.69</td></tr>
+            <tr><td>Combined</td><td>½″</td><td>21.66 kpsi</td><td>4.16</td><td>15.21 kpsi</td><td>5.92</td></tr>
           </tbody>
         </table>
       </div>
+      <p>The ¼″ bolt in aluminum plates exceeded the 90 kpsi yield strength under compression and combined loading (factor of safety below 1).</p>
+
+      <h3>Joint Stiffness (Compression)</h3>
+      <div class="results-table-wrap" role="region" aria-label="Joint stiffness by bolt size and plate material" tabindex="0">
+        <table class="results-table">
+          <thead>
+            <tr>
+              <th>Bolt</th>
+              <th>Aluminum Plates</th>
+              <th>Copper Plates</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>¼″</td><td>8E06 lb/in</td><td>2E08 lb/in</td></tr>
+            <tr><td>⅜″</td><td>2.15E07 lb/in</td><td>3.07E07 lb/in</td></tr>
+            <tr><td>½″</td><td>3E07 lb/in</td><td>5E07 lb/in</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The ¼″ copper value comes from a steep best-fit line and is out of line with the other two sizes, so it should be treated with caution.</p>
+
+      <h3>Mesh Resolution Study (⅜″ Bolt, Copper, Combined Loading)</h3>
+      <div class="results-table-wrap" role="region" aria-label="Mesh resolution study" tabindex="0">
+        <table class="results-table">
+          <thead>
+            <tr>
+              <th>Mesh</th>
+              <th>Nodes</th>
+              <th>Max Von Mises</th>
+              <th>Max Deformation</th>
+              <th>FoS</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Coarse (1)</td><td>55,392</td><td>19,126 psi</td><td>1.669E-4 in</td><td>4.71</td></tr>
+            <tr><td>Medium (2)</td><td>94,313</td><td>24,382 psi</td><td>1.6758E-4 in</td><td>3.69</td></tr>
+            <tr><td>Fine (3)</td><td>156,852</td><td>24,647 psi</td><td>1.6819E-4 in</td><td>3.65</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Moving from the medium to the fine mesh changed the peak stress by about 1%, while the coarse mesh under-predicted it. The coarse mesh's higher factor of safety most likely reflects under-resolved stress rather than a better joint.</p>
 
       <div class="material-selection">
-        <span class="material-selection-label">Recommended Candidate · AISI 4140 Alloy Steel</span>
-        <p>For a strength-focused bolted connection, AISI 4140 alloy steel is the strongest candidate of these four when appropriately heat-treated. Its high yield strength and stiffness make it suitable for demanding mechanical fastening applications. Final selection would still depend on the actual loads, bolt size, heat treatment, fatigue requirements, corrosion exposure, and compatibility with the plate material.</p>
+        <span class="material-selection-label">Recommendation · ⅜″ Bolt, Copper Plates</span>
+        <p>The ½″ bolt had the highest stiffness and factor of safety for both plate materials, but its factor of safety was well above the required 2 and its deformation was higher than the ⅜″ setup under combined loading. The ¼″ bolt was insufficient in aluminum. The ⅜″ bolt gave an acceptable stress level while keeping the joint stiff, and copper plates gave lower deformation and stress and a higher factor of safety than aluminum overall.</p>
       </div>
-
-      <h3>Material Selection Considerations</h3>
-      <div class="results-table-wrap" role="region" aria-label="Material selection considerations" tabindex="0">
-        <table class="results-table">
-          <thead>
-            <tr>
-              <th>Material</th>
-              <th>When to Consider</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Stainless Steel 304</td>
-              <td>When corrosion resistance is a priority, such as outdoor, marine-adjacent, or chemically exposed environments.</td>
-            </tr>
-            <tr>
-              <td>Aluminum 6061-T6</td>
-              <td>When reducing assembly weight is more important than maximizing bolt stiffness and strength. Thread strength and fatigue requirements need careful evaluation.</td>
-            </tr>
-            <tr>
-              <td>Copper C110</td>
-              <td>Generally unsuitable for highly loaded structural fasteners, but may be relevant where electrical or thermal conductivity is required and mechanical loads are modest.</td>
-            </tr>
-            <tr>
-              <td>AISI 4140 Alloy Steel</td>
-              <td>A strong candidate for high-load fastening when its heat treatment, toughness, fatigue performance, and corrosion protection suit the application.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p>Material selection should be based on the complete application, including loading, fatigue, environment, temperature, galvanic compatibility, manufacturability, and cost. The strongest material is not automatically the best choice for every connection.</p>
+      <p style="font-size:.82rem;color:var(--muted)">All results are static FEA simulation outputs from a course project, using the load values and 90 kpsi bolt yield strength provided in the assignment. No physical testing was done.</p>
 
       <h3>Skills Demonstrated</h3>
       <div class="skills-chips">
-        <span class="tag">ANSYS FEA</span>
+        <span class="tag">ANSYS Static Structural</span>
         <span class="tag">Multi-Load Simulation</span>
         <span class="tag">Mesh Convergence</span>
-        <span class="tag">Failure Mode Analysis</span>
-        <span class="tag">Material Selection</span>
+        <span class="tag">Factor of Safety Analysis</span>
+        <span class="tag">Joint Stiffness</span>
+        <span class="tag">Material Comparison</span>
+        <span class="tag">SolidWorks-to-ANSYS Workflow</span>
       </div>
     </div>
   </div>
