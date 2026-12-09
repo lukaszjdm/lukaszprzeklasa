@@ -243,6 +243,8 @@
 
     .img-grid img:hover { transform: scale(1.04); }
 
+    .img-grid.arduino-gallery img { height: 260px; }
+
     /* Preserve the full hydroplane build and testing photos in the gallery. */
     .hydroplane-gallery {
        grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -826,31 +828,58 @@
     <div class="project-header">
       <div class="project-header-left">
         <h2>Autonomous Drawing Device</h2>
-        <p>Arduino Mechatronics Project</p>
+        <p>Driving Drawing Device (DDD) · Device Design &amp; Prototyping · Arduino Mechatronics</p>
       </div>
       <div class="project-tools">
         <span class="tag tag-accent">Arduino</span>
         <span class="tag">DC Motors</span>
         <span class="tag">H-Bridge</span>
-        <span class="tag">Stepper Motor</span>
-        <span class="tag">Oct – Dec 2021</span>
+        <span class="tag">CAD</span>
+        <span class="tag">Fall 2021</span>
       </div>
     </div>
     <div class="project-body">
       <h3>Overview</h3>
-      <p>Collaborated on an Arduino-based autonomous drawing device that combines motor control, a stepper-operated pen mechanism, and integrated wiring and mechanical assembly into one working prototype.</p>
+      <p>Fall 2021 device design and prototyping project (Team S2:3). The goal was a small Arduino-controlled car that draws with a marker as it drives. I took the design from a CAD model through a cardboard concept to a working prototype, then tested it by drawing straight lines and circles. The team then selected a final device based on size, rigidity, and agility.</p>
 
-      <h3>Contributions</h3>
+      <h3>Design &amp; Fabrication</h3>
       <ul>
-        <li>Integrated two DC motors driven through an H-bridge for movement control</li>
-        <li>Used a stepper motor to operate the pen mechanism</li>
-        <li>Programmed the Arduino to coordinate the motors and the pen</li>
-        <li>Wired and assembled the electrical and mechanical components</li>
-        <li>Troubleshot the prototype until it operated reliably</li>
+        <li>Modeled the chassis and wheels in CAD and built a bill of materials with mass, embodied carbon, and embodied energy (from the ICE table) for each part</li>
+        <li>Built a 6.6 × 6.6 in cardboard concept first. Cardboard was chosen over the original plywood plan because it was lighter, cheaper, and easier to form</li>
+        <li>Flagged balance, attaching parts to cardboard, chassis flex, and device malfunctions as concerns, then stiffened the design by moving to a half-inch plastic/wood board cut to 7 × 7 in</li>
+        <li>Drilled the center hole for the marker and rounded the edges, then hot-glued the two DC motors so both wheels sat at the center, taped the breadboard down near center to keep the weight even, and hot-glued the Arduino UNO R3 with its ports accessible</li>
+        <li>Cut a syringe into a tube and hot-glued it around the marker as a clamp-style holder, and added a support underneath to keep the device level</li>
+        <li>Wired the two DC motors through an H-bridge and checked and corrected the wiring after the DC motor Arduino check-in to reach the final prototype</li>
       </ul>
 
-      <h3>Project Photos</h3>
-      <div class="img-grid">
+      <h3>Testing</h3>
+      <ul>
+        <li>Drew straight lines to check speed, which requires both DC motors to run at the same speed</li>
+        <li>Drew circles to check how tightly it can turn, running a single motor so the device pivots</li>
+        <li>The prototype completed the circle test successfully</li>
+      </ul>
+
+      <h3>Bill of Materials</h3>
+      <p>The team's final device came to a total parts cost of $23.03. It used an Arduino Uno R3, two DC motors and an H-bridge, a servo motor on servo brackets, two LEDs, a breadboard with 16 jumper wires, a 4×AA battery holder, and a marker held in a holder and collar on a plastic chassis. For my own prototype's bill of materials, the chassis, wheels, and marbles totaled about 0.064 kg of embodied CO₂ and 1.13 MJ of embodied energy.</p>
+
+      <h3>Prototype Photos</h3>
+      <div class="img-grid arduino-gallery">
+        <figure>
+          <img src="images/projects/arduino-drawing-device/cardboard-initial-prototype.jpg" alt="Cardboard concept chassis with wheels, breadboard, and Arduino board laid out" loading="lazy">
+          <figcaption>Initial cardboard concept with wheels, breadboard, and Arduino laid out.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/projects/arduino-drawing-device/individual-prototype-finished.jpg" alt="Finished prototype on a board chassis with a marker, two yellow DC-motor wheels, Arduino, and breadboard" loading="lazy">
+          <figcaption>Finished prototype on the half-inch board chassis, with marker clamp, DC motors, Arduino, and breadboard.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/projects/arduino-drawing-device/circle-drawing-test.jpg" alt="Overlapping circles drawn on paper by the drawing device during testing" loading="lazy">
+          <figcaption>Circles drawn by the device during testing.</figcaption>
+        </figure>
+      </div>
+
+      <h3>Final Team Device</h3>
+      <div class="img-grid arduino-gallery">
         <figure>
           <img src="images/projects/arduino-drawing-device/drawing-robot-side-view.png" alt="Two-wheeled Arduino drawing robot with a marker mounted upright on the chassis, shown from the side" loading="lazy">
           <figcaption>Two-wheeled chassis with the Arduino board mounted on standoffs, a battery pack, and a marker held upright for drawing.</figcaption>
@@ -866,9 +895,10 @@
         <span class="tag">Arduino Programming</span>
         <span class="tag">DC Motor Control</span>
         <span class="tag">H-Bridge Drivers</span>
-        <span class="tag">Stepper Motors</span>
-        <span class="tag">Electromechanical Integration</span>
-        <span class="tag">Prototype Troubleshooting</span>
+        <span class="tag">CAD Modeling</span>
+        <span class="tag">Bill of Materials</span>
+        <span class="tag">Rapid Prototyping</span>
+        <span class="tag">Prototype Testing</span>
       </div>
     </div>
   </div>
