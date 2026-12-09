@@ -840,7 +840,16 @@
     </div>
     <div class="project-body">
       <h3>Overview</h3>
-      <p>Fall 2021 device design and prototyping project (Team S2:3). The goal was a small Arduino-controlled car that draws with a marker as it drives. I took the design from a CAD model through a cardboard concept to a working prototype, then tested it by drawing straight lines and circles. The team then selected a final device based on size, rigidity, and agility.</p>
+      <p>Fall 2021 ME 250 (Introduction to Engineering Design) project with Team S2-3, a team of four. The brief was to design an autonomous, marker-based drawing device for a print shop owner producing custom-designed flyers. The team developed and selected the concept together (the "Triple D" self-driving drawing device), each member then built an individual prototype, and the team improved on the best one for the final device. I presented the morphological charts, comparison table, concept sketches, and CAD model for the team, then took my own prototype from CAD through a working build and test.</p>
+
+      <h3>Concept Design (Team Phase)</h3>
+      <ul>
+        <li>Defined the problem, objectives, constraints, and metrics: draw precisely and reliably, handle complex symbols, draw a symbol 3 times in under 3 minutes, fit on 8.5 × 11 in paper with a minimum 1.5 × 1.5 in mark, fit in a 33 × 10 × 17 in locker, and stay low cost</li>
+        <li>Researched existing Arduino drawing machines and built objective-means and function-means trees</li>
+        <li>Built a morphological chart of means for each function, removed infeasible and unnecessary means, and generated twenty design concepts from it</li>
+        <li>Narrowed twenty concepts to five, scored them with a weighted comparison table (accuracy 35%, efficiency 30%, cost 25%, user-friendliness 10%) using the Best of Class method, and picked the top three: cycloid machine, X-Y drawing device, and the wheeled Triple D robot</li>
+        <li>Chose the Triple D wheeled robot for its weight, motor strength, design space, and fit to the objectives, and sketched and modeled it in CAD</li>
+      </ul>
 
       <h3>Design &amp; Fabrication</h3>
       <ul>
@@ -861,6 +870,18 @@
 
       <h3>Bill of Materials</h3>
       <p>The team's final device came to a total parts cost of $23.03. It used an Arduino Uno R3, two DC motors and an H-bridge, a servo motor on servo brackets, two LEDs, a breadboard with 16 jumper wires, a 4×AA battery holder, and a marker held in a holder and collar on a plastic chassis. For my own prototype's bill of materials, the chassis, wheels, and marbles totaled about 0.064 kg of embodied CO₂ and 1.13 MJ of embodied energy.</p>
+
+      <h3>Concept Phase</h3>
+      <div class="img-grid arduino-gallery">
+        <figure>
+          <img src="images/projects/arduino-drawing-device/triple-d-concept-sketch.jpg" alt="Hand sketch of the Triple D wheeled drawing device with labeled components" loading="lazy">
+          <figcaption>Concept sketch of the Triple D wheeled drawing device.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/projects/arduino-drawing-device/concept-comparison-table.jpg" alt="Weighted comparison table scoring five design concepts" loading="lazy">
+          <figcaption>Weighted comparison of the five best concepts (Concept 2, the wheeled robot, scored highest at 8).</figcaption>
+        </figure>
+      </div>
 
       <h3>Prototype Photos</h3>
       <div class="img-grid arduino-gallery">
