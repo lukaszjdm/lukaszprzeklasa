@@ -416,7 +416,7 @@
         <p>Performance Clutch Upgrade — Static Structural FEA & Value Engineering</p>
       </div>
       <div class="project-tools">
-        <span class="tag tag-accent">SolidWorks Simulation</span>
+        <span class="tag tag-accent">ANSYS Static Structural</span>
         <span class="tag">Static Structural FEA</span>
         <span class="tag">Von Mises Stress</span>
         <span class="tag">Value Engineering</span>
@@ -427,12 +427,13 @@
       <p>Design and validate a high-strength metal replacement eyelet for the BMW E36 clutch pedal assembly. The factory plastic eyelet is prone to brittle fracture under the increased hydraulic load of aftermarket performance clutches — a failure mode that leaves the driver with a dead pedal. This study validates a precision-machined metal alternative at a fraction of the boutique aftermarket cost.</p>
 
       <h3>Methodology</h3>
-      <p>Static Structural FEA was conducted in SolidWorks Simulation under a 2500 N worst-case panic-load, accounting for the 4:1 mechanical advantage of the clutch pedal arm and the high clamp pressure of a Stage 2 hydraulic system.</p>
+      <p>The part was modeled in SolidWorks, and static structural FEA was conducted in ANSYS under a 2500 N worst-case panic-load, accounting for the 4:1 mechanical advantage of the clutch pedal arm and the high clamp pressure of a Stage 2 hydraulic system.</p>
       <div class="material-selection">
-        <span class="material-selection-label">Selected Material · Carbon Steel</span>
-        <p>Chosen for its strength, stiffness, and durability compared with 3D-printable materials such as PLA and ABS. Its availability, my existing welding experience, and access to surplus steel also made it a practical, cost-effective option for fabrication.</p>
+        <span class="material-selection-label">Selected Material · AISI 4140 Low-Alloy Steel</span>
+        <p>Chosen for its strength, stiffness, and durability compared with 3D-printable materials such as PLA and ABS. Availability, my existing welding experience, and access to surplus steel also made it a practical, cost-effective option for fabrication.</p>
       </div>
       <ul>
+        <li>Material assigned in the simulation: AISI 4140 low-alloy steel</li>
         <li>Custom eyelet modeled in SolidWorks to match E36 pedal pin and Tilton-style master cylinder rod dimensions</li>
         <li>2500 N (~560 lbs) axial force applied at clutch pedal leverage ratio</li>
         <li>Eyelet pin-hole fixed as pivot constraint</li>
@@ -470,7 +471,7 @@
           <tr>
             <td>Peak Von Mises Stress</td>
             <td>70.0 MPa</td>
-            <td>Below yield — fatigue-resistant metal vs. brittle OEM plastic</td>
+            <td>Well below the yield strength of 4140 steel; the OEM plastic is brittle by comparison</td>
           </tr>
           <tr>
             <td>Max Displacement</td>
@@ -480,7 +481,7 @@
           <tr class="highlight-row">
             <td>Factor of Safety</td>
             <td>9.31</td>
-            <td>Withstands 9× the force required to shatter the factory clip</td>
+            <td>Minimum factor of safety against yield for 4140 steel at the 2,500 N worst-case load</td>
           </tr>
         </tbody>
       </table>
@@ -505,12 +506,12 @@
           <tr class="highlight-row">
             <td>Custom Engineered Metal Eyelet (Heim Joint + OEM Hardware)</td>
             <td>~$10</td>
-            <td>Identical — validated 9.31 FOS</td>
+            <td>Validated by FEA — 9.31 FOS at 2,500 N</td>
           </tr>
         </tbody>
       </table>
       </div>
-      <p>This represents a <strong style="color:var(--accent)">90% cost reduction</strong> while maintaining a safety margin that exceeds Stage 2 hydraulic clutch system requirements.</p>
+      <p>This represents a <strong style="color:var(--accent)">roughly 95% cost reduction</strong> (about $10 versus $200) while keeping a 9.31 safety factor at the 2,500 N worst-case load.</p>
 
       <h3>Skills Demonstrated</h3>
       <div class="skills-chips">
