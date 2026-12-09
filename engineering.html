@@ -425,7 +425,7 @@
     </div>
     <div class="project-body">
       <h3>Objective</h3>
-      <p>Design and validate a high-strength metal replacement eyelet for the BMW E36 clutch pedal assembly. The factory plastic eyelet is prone to brittle fracture under the increased hydraulic load of aftermarket performance clutches — a failure mode that leaves the driver with a dead pedal. This study validates a precision-machined metal alternative at a fraction of the boutique aftermarket cost.</p>
+      <p>Design and validate a high-strength metal replacement eyelet for the BMW E36 clutch pedal assembly. The factory plastic eyelet is prone to brittle fracture under the increased hydraulic load of aftermarket performance clutches — a failure mode that leaves the driver with a dead pedal. This study validates a metal alternative at a fraction of the boutique aftermarket cost: a heim joint that I cut and modified, paired with an attachment to the master cylinder that I fabricated from spare parts.</p>
 
       <h3>Methodology</h3>
       <p>The part was modeled in SolidWorks, and static structural FEA was conducted in ANSYS under a 2500 N worst-case panic-load, accounting for the 4:1 mechanical advantage of the clutch pedal arm and the high clamp pressure of a Stage 2 hydraulic system.</p>
@@ -437,6 +437,7 @@
         <li>Custom eyelet modeled in SolidWorks to match E36 pedal pin and Tilton-style master cylinder rod dimensions</li>
         <li>2500 N (~560 lbs) axial force applied at clutch pedal leverage ratio</li>
         <li>Eyelet pin-hole fixed as pivot constraint</li>
+        <li>Mesh refined in ANSYS to get the most accurate simulation results</li>
         <li>Section clipping used to verify internal stress at the threaded shaft–eyelet body transition</li>
         <li>Von Mises Stress and Resultant Displacement recorded as key metrics</li>
       </ul>
@@ -504,7 +505,7 @@
             <td>High (over-engineered for branding)</td>
           </tr>
           <tr class="highlight-row">
-            <td>Custom Engineered Metal Eyelet (Heim Joint + OEM Hardware)</td>
+            <td>Custom Metal Eyelet (Modified Heim Joint + Fabricated Master Cylinder Attachment)</td>
             <td>~$10</td>
             <td>Validated by FEA — 9.31 FOS at 2,500 N</td>
           </tr>
@@ -544,11 +545,11 @@
       <p>Design and validate a safe, high-efficiency mounting solution for a 190°C diesel heater exhaust pipe passing through a structural panel in a 0°C ambient environment. The goal was to minimize heat conduction to the surrounding structure while maintaining non-combustible safety requirements.</p>
 
       <h3>Methodology</h3>
-      <p>The analysis followed a rigorous digital engineering workflow using CAD modeling in SolidWorks followed by Steady-State Thermal FEA in ANSYS Discovery. Four materials with widely varying thermal conductivity were compared across identical boundary conditions.</p>
+      <p>The analysis followed a digital engineering workflow, using CAD modeling in SolidWorks followed by Steady-State Thermal FEA in ANSYS Discovery. Four materials with widely varying thermal conductivity were compared across identical boundary conditions.</p>
       <ul>
         <li>CAD plate geometry modeled in SolidWorks with a central exhaust hole</li>
         <li>190°C Fixed Temperature applied to inner face of exhaust hole (heat source)</li>
-        <li>Convection (h = 10 W/m·K) applied to all exterior surfaces at 0°C ambient</li>
+        <li>Convection (h = 10 W/(m²·K)) applied to all exterior surfaces at 0°C ambient</li>
         <li>Total Heat Flux (Qout) measured as the key performance metric across all four material simulations</li>
       </ul>
 
@@ -613,7 +614,7 @@
       </div>
 
       <h3>Engineering Recommendation</h3>
-      <p>Plywood delivered optimal thermal performance (Qout = 0.856 W) — a 97.8% reduction versus carbon steel baseline. Rather than eliminating plywood due to the 190°C fire hazard, the final design decision adds a non-combustible ceramic collar between the exhaust pipe and wood surface. This approach solves the safety constraint through design iteration rather than performance compromise.</p>
+      <p>Plywood delivered optimal thermal performance (Qout = 0.856 W) — a 97.8% reduction versus carbon steel baseline. Rather than eliminating plywood due to the 190°C fire hazard, the final design decision adds a non-combustible ceramic collar between the exhaust pipe and wood surface (the collar is a design addition and was not part of the simulation). This approach solves the safety constraint through design iteration rather than performance compromise.</p>
 
       <h3>Skills Demonstrated</h3>
       <div class="skills-chips">
@@ -643,15 +644,17 @@
     </div>
     <div class="project-body">
       <h3>Overview</h3>
-      <p>Collaborated in a cross-functional team to design and develop a high-speed mini hydroplane for UIC's senior capstone program. The project spanned the full engineering design cycle — from concept and simulation through physical fabrication and public demonstration at the Engineering EXPO.</p>
+      <p>Collaborated in a four-person cross-functional team to design and build a high-speed mini hydroplane for UIC's senior capstone program: 8 ft × 4 ft, built from marine plywood and fiberglass composite, and designed for a 250 lb driver and a target speed of 25 mph. The project spanned the full engineering design cycle — from concept and simulation through physical fabrication, on-water testing, and public demonstration at the Engineering EXPO. The boat reached its 25 mph target, verified with a GPS speedometer phone app.</p>
 
       <h3>Contributions</h3>
       <ul>
-        <li>Developed a detailed 3D CAD model of the steering bracket in SolidWorks</li>
-        <li>Performed ANSYS stress simulations on the steering bracket to validate structural reliability under load</li>
-        <li>Executed precise assembly of the steering system, ensuring all components met design specifications</li>
-        <li>Applied composite resin to the hull to enhance structural rigidity and meet engineering standards</li>
-        <li>Led hands-on construction and functionality testing prior to the EXPO showcase</li>
+        <li>Developed a 3D CAD model of the steering bracket in SolidWorks</li>
+        <li>Performed ANSYS stress simulations on the steering bracket to assess its structural performance under load</li>
+        <li>Assembled the steering system to design specifications</li>
+        <li>Applied composite resin to the hull to add structural rigidity</li>
+        <li>Participated in hands-on construction and functional testing prior to the EXPO showcase</li>
+        <li>Verified the 25 mph target speed during on-water testing using a GPS speedometer phone app</li>
+        <li>Contributed to project planning and design-evaluation deliverables, including a Gantt chart, FMEA, House of Quality, and engineering analyses</li>
       </ul>
 
       <h3>Project Gallery</h3>
@@ -682,6 +685,7 @@
         <span class="tag">Systems Assembly</span>
         <span class="tag">Cross-Functional Teamwork</span>
         <span class="tag">Prototype Testing</span>
+        <span class="tag">Project Planning (Gantt, FMEA, House of Quality)</span>
       </div>
     </div>
   </div>
@@ -690,7 +694,7 @@
   <div class="project-block" id="bolt-fea">
     <div class="project-header">
       <div class="project-header-left">
-        <h2>Bolt Stress Testing & FEA Analysis</h2>
+        <h2>Bolt Stress Study & FEA Analysis</h2>
         <p>Multi-Material Bolt Selection Study · ANSYS FEA</p>
       </div>
       <div class="project-tools">
@@ -796,6 +800,46 @@
         <span class="tag">Mesh Convergence</span>
         <span class="tag">Failure Mode Analysis</span>
         <span class="tag">Material Selection</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECT 5: ARDUINO DRAWING DEVICE -->
+  <div class="project-block" id="arduino-drawing-device">
+    <div class="project-header">
+      <div class="project-header-left">
+        <h2>Autonomous Drawing Device</h2>
+        <p>Arduino Mechatronics Project</p>
+      </div>
+      <div class="project-tools">
+        <span class="tag tag-accent">Arduino</span>
+        <span class="tag">DC Motors</span>
+        <span class="tag">H-Bridge</span>
+        <span class="tag">Stepper Motor</span>
+        <span class="tag">Oct – Dec 2021</span>
+      </div>
+    </div>
+    <div class="project-body">
+      <h3>Overview</h3>
+      <p>Collaborated on an Arduino-based autonomous drawing device that combines motor control, a stepper-operated pen mechanism, and integrated wiring and mechanical assembly into one working prototype.</p>
+
+      <h3>Contributions</h3>
+      <ul>
+        <li>Integrated two DC motors driven through an H-bridge for movement control</li>
+        <li>Used a stepper motor to operate the pen mechanism</li>
+        <li>Programmed the Arduino to coordinate the motors and the pen</li>
+        <li>Wired and assembled the electrical and mechanical components</li>
+        <li>Troubleshot the prototype until it operated reliably</li>
+      </ul>
+
+      <h3>Skills Demonstrated</h3>
+      <div class="skills-chips">
+        <span class="tag">Arduino Programming</span>
+        <span class="tag">DC Motor Control</span>
+        <span class="tag">H-Bridge Drivers</span>
+        <span class="tag">Stepper Motors</span>
+        <span class="tag">Electromechanical Integration</span>
+        <span class="tag">Prototype Troubleshooting</span>
       </div>
     </div>
   </div>
